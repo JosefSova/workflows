@@ -1,8 +1,8 @@
-name: Kontrola samostatných playlistů
+name: Kontrola zahraničních playlistů
 
 on:
   schedule:
-    - cron: '17 3 * * *'
+    - cron: '35 4 * * *'
   workflow_dispatch:
 
 permissions:
@@ -53,5 +53,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add *_online.m3u
-          git diff --cached --quiet || git commit -m "Aktualizace samostatných online playlistů"
+          git diff --cached --quiet || git commit -m "Aktualizace zahraničních online playlistů"
           git push
