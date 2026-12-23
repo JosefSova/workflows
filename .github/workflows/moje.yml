@@ -1,0 +1,25 @@
+name: Sestavení vlastního playlistu
+
+on:
+  push:
+    paths: ['poradi.txt', 'uprav.py']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sestavení a uložení
+        run: |
+          python3 uprav.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add moje_cz.m3u
+          git diff --cached --quiet || git commit -m "Aktualizace moje_cz.m3u"
+          git pull --rebase origin main
+          git push

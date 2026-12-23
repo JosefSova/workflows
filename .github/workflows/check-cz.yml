@@ -32,12 +32,13 @@ jobs:
           test -s checked/online.m3u
           test "$(grep -c '^#EXTINF' checked/online.m3u)" -ge 5
           cp checked/online.m3u cz_online.m3u
+          python3 uprav.py
 
       - name: Uložení výsledku
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add cz_online.m3u
+          git add cz_online.m3u moje_cz.m3u
           git diff --cached --quiet || git commit -m "Aktualizace cz_online.m3u"
           git pull --rebase origin main
           git push
