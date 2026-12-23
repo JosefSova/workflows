@@ -19,6 +19,7 @@ WarnerTV.cz@SD | Warner TV (Czech Republic)
 
 [Ostatní]
 CT1.cz@SD | CT1
+CT2.cz@SD | CT2
 Prima.cz@SD | Prima (Czech Republic) (1080p)
 PrimaCool.cz@SD | Prima Cool
 PrimaKrimi.cz@SD | Prima Krimi
@@ -56,7 +57,6 @@ SpektrumHome.cz@SD | Spektrum Home (Czech Republic)
 
 [Dokumenty]
 BBCEarth.uk@Czechia | BBC Earth Czechia
-CT2.cz@SD | CT2
 History.cz@SD | History (Czech Republic)
 LoveNature.ca@4KCzechia | Love Nature 4K Czechia
 LoveNature.ca@Czechia | Love Nature Czechia
