@@ -2,6 +2,9 @@
 # Kanály ve skupině [SKRYTÉ] se nezobrazí. Text za | neměňte na začátku řádku.
 
 [Filmy]
+HBO.cz@SD | HBO (Czech Republic)
+HBO2.cz@SD | HBO 2 (Czech Republic)
+HBO3.cz@SD | HBO 3 (Czech Republic)
 AXNBlack.us@CzechRepublic | AXN Black (United States) Czech Republic
 AXNCEE.es@CzechRepublic | AXN CEE Czech Republic
 AMCEurope.uk@CzechRepublic | AMC Europe Czech Republic
@@ -11,13 +14,20 @@ FILMBOXPlusEmotion.pl@Czechia | FILMBOX+ Emotion Czechia
 FILMBOXPlusHits.pl@Czechia | FILMBOX+ Hits Czechia
 FILMBOXPlusLoveCrime.pl@Czechia | FILMBOX+ Love & Crime
 FILMBOXPlusOne.pl@Czechia | FILMBOX+ One Czechia
-HBO2.cz@SD | HBO 2 (Czech Republic)
-HBO3.cz@SD | HBO 3 (Czech Republic)
-HBO.cz@SD | HBO (Czech Republic)
 KinoBarrandov.cz@SD | Kino Barrandov
 WarnerTV.cz@SD | Warner TV (Czech Republic)
 
 [Ostatní]
+CT1.cz@SD | CT1
+Prima.cz@SD | Prima (Czech Republic) (1080p)
+PrimaCool.cz@SD | Prima Cool
+PrimaKrimi.cz@SD | Prima Krimi
+PrimaLove.cz@SD | Prima Love
+PrimaShow.cz@SD | Prima Show (1080p)
+PrimaMax.cz@SD | Prima Max
+PrimaStar.cz@SD | Prima Star (1080p)
+PrimaZoom.cz@SD | Prima Zoom (1080p)
+BarrandovKrimi.cz@SD | Barrandov Krimi (1080p)
 AnimalPlanet.cz@SD | Animal Planet (Czech Republic)
 Ballcasterz.cz@SD | Ballcasterz
 DiscoveryChannel.cz@SD | Discovery Channel (Czech Republic)
@@ -29,14 +39,6 @@ History2.cz@SD | History2
 InvestigationDiscovery.cz@SD | Investigation Discovery (Czech Republic)
 KVIFFTV.cz@SD | KVIFF TV
 MnauTV.cz@SD | Mnau TV (1080p)
-Prima.cz@SD | Prima (Czech Republic) (1080p)
-PrimaCool.cz@SD | Prima Cool
-PrimaKrimi.cz@SD | Prima Krimi
-PrimaLove.cz@SD | Prima Love
-PrimaShow.cz@SD | Prima Show (1080p)
-PrimaMax.cz@SD | Prima Max
-PrimaStar.cz@SD | Prima Star (1080p)
-PrimaZoom.cz@SD | Prima Zoom (1080p)
 Story4.hu@Czechia | Story4 Czechia
 TelevizeSeznam.cz@SD | Televize Seznam (1080p)
 TLC.cz@SD | TLC (Czech Republic)
@@ -66,8 +68,6 @@ ViasatNature.cz@SD | Viasat Nature (Czech Republic)
 ViasatHistory.cz@SD | Viasat History (Czech Republic)
 
 [Všeobecné]
-BarrandovKrimi.cz@SD | Barrandov Krimi (1080p)
-CT1.cz@SD | CT1
 JC1.cz@SD | JC1 (1080p)
 Jihoceskatelevize.cz@SD | Jihoceska televize (1080p)
 PlzenTV.cz@SD | Plzen TV (1080p)
@@ -89,20 +89,20 @@ Nickelodeon.cz@SD | Nickelodeon (Czech Republic)
 Nicktoons.cz@SD | Nicktoons (Czech Republic)
 
 [Zprávy]
-CNNPrimaNews.cz@SD | CNN Prima News (1080p)
 CT24.cz@SD | CT24 (1080p)
+CNNPrimaNews.cz@SD | CNN Prima News (1080p)
 
 [Sport]
 CTSport.cz@SD | CT Sport (720p)
-Eurosport1.fr@Czechia | Eurosport 1 Czechia
-Eurosport2.fr@Czechia | Eurosport 2 Czechia
-Eurosport4KCzechia.cz@UHD | Eurosport 4K Czechia
-GolfChannel.cz@SD | Golf Channel (Czech Republic)
 PrimaSportCzechia.cz@SD | Prima Sport Czechia
 Sport1.cz@SD | Sport1 (Czech Republic)
 Sport1.cz@HD | Sport1 (Czech Republic) HD
 Sport2.cz@SD | Sport2
 Sport2.cz@HD | Sport2 HD
+Eurosport1.fr@Czechia | Eurosport 1 Czechia
+Eurosport2.fr@Czechia | Eurosport 2 Czechia
+Eurosport4KCzechia.cz@UHD | Eurosport 4K Czechia
+GolfChannel.cz@SD | Golf Channel (Czech Republic)
 
 [Hudba]
 MusicBoxClassic.cz@SD | Music Box Classic
